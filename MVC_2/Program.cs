@@ -1,3 +1,5 @@
+using Microsoft.AspNetCore.Mvc;
+
 var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
@@ -24,6 +26,16 @@ app.MapControllerRoute(
     name: "default",
     pattern: "{controller=Home}/{action=Index}/{id?}")
     .WithStaticAssets();
+//General Routing
+//app.MapControllerRoute(
+//    name: "Member",
+//    pattern: "Player/{action}",
+//    defaults: new
+//    {
+//        controller = "Member",
+//        action = "Index"
+//    });
+
 
 
 app.Run();
